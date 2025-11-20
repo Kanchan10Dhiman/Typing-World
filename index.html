@@ -1,0 +1,79 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing World</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- Google font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Typing World</div>
+        <button id="themeToggle">☀️</button>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="bg-animation">
+        <div id="main" style="animation: 1s ease-out 0s 1 normal forwards running enterani;">
+            <div id="div1">
+                <div id="paragraph">
+                    <h1 id="firstheading" style="text-align: center;">Typing Speed Test</h1>
+                    <p id="p1">Press "Start" to begin the test</p>
+                    <form>
+                        <textarea name="input" id="input" rows="5" cols="40" placeholder="Enter your text here..." disabled="" style="color: black; font-weight: bold; margin-left: 25px;"></textarea>
+                    </form>
+                    
+                    <!-- BUTTONS -->
+                    <div id="buttons">
+                        <button class="button" id="btn1"><span>Start</span></button>
+                        <button class="button" id="btn2" disabled="" style="cursor: not-allowed; display: none;"><span>Pause</span></button>
+                        <button class="button" id="btn3" disabled="" style="cursor: not-allowed; display: none;"><span>Restart</span></button>
+                        <button class="button" id="submitBtn" style="display: none;"><span>Submit</span></button>
+                        <button class="button" id="btn4"><span>Close</span></button>
+                    </div>
+
+                    <!-- RESULTS SECTION -->
+                    <div id="features">
+                        <div class="pg" id="time"><p>Time</p></div>
+                        <div class="pg" id="wordspersec"><p>WPM</p></div>
+                        <div class="pg" id="accuracy"><p>Accuracy</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+     <!-- Footer Section -->
+     <footer class="footer">
+        <div class="footer-container">
+            <p>© 2025 Typing World. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" class="icon_facebook" title="Facebook">
+                    <i class="ri-facebook-circle-fill"></i>
+                </a>
+                <!-- <a href="#" class="icon twitter" title="Twitter"></a> -->
+                <a href="https://www.instagram.com/star_boy_sujal_/" class="icon_instagram" title="Instagram">
+                    <i class="ri-instagram-line"></i>
+                </a>
+                <!-- <a href="#" class="icon linkedin" title="LinkedIn"></a> -->
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <div id="resultModal" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); padding: 20px; background: linear-gradient(135deg, rgb(35, 37, 38), rgb(65, 67, 69)) 0% 0% / 300% 300%; animation: 4s ease 0s infinite normal none running div1back, 4s ease 0s infinite normal none running div1effect; color: white; font-family: &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif; font-size: 20px; width: 1480px; height: 350px; max-width: 1480px; max-height: 380px; overflow: auto;">
+     <h2 style="font-family:serif; font-size:50px">Typing Test Results</h2>
+     <p id="modalTime" style="font-size:30px; font-family:Georgia, serif; text-align:center"></p>
+     <p id="modalWPM" style="font-size:30px; font-family:Georgia, serif; text-align:center"></p>
+     <p id="modalAccuracy" style="font-size:30px; font-family:Georgia, serif; text-align:center"></p>
+ </div>
+
+
+
+</body></html>
